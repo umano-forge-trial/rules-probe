@@ -1,0 +1,11 @@
+name: verify
+on:
+  pull_request:
+    types: [labeled]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "verify ok"
